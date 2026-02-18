@@ -10,6 +10,7 @@ export type Chapter = {
     durationWeeks: number;
     isProject?: boolean;
     isInternship?: boolean;
+    resources?: { label: string; url: string }[];
 };
 
 export const FULL_ROADMAP: Chapter[] = [

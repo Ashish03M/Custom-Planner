@@ -1,0 +1,580 @@
+{
+    "subjects": [
+        {
+            "id": "free-python",
+            "name": "Python & AI Basics",
+            "displayName": "Week 1: AI Basics + Python",
+            "color": "bg-blue-50 border-blue-200",
+            "category": "foundation",
+            "chapterIds": [
+                "fp-01"
+            ],
+            "tags": {
+                "level": "intro",
+                "category": "python"
+            }
+        },
+        {
+            "id": "free-dsa",
+            "name": "Data Structures & Algorithms",
+            "displayName": "Week 2: DSA in Python",
+            "color": "bg-indigo-50 border-indigo-200",
+            "category": "foundation",
+            "chapterIds": [
+                "fp-02"
+            ],
+            "tags": {
+                "level": "intro",
+                "category": "dsa"
+            }
+        },
+        {
+            "id": "free-adv-python",
+            "name": "Advanced Python",
+            "displayName": "Week 3: Advanced Python",
+            "color": "bg-purple-50 border-purple-200",
+            "category": "foundation",
+            "chapterIds": [
+                "fp-03"
+            ],
+            "tags": {
+                "level": "intermediate",
+                "category": "python"
+            }
+        },
+        {
+            "id": "free-git",
+            "name": "Version Control",
+            "displayName": "Week 4: Git & GitHub",
+            "color": "bg-gray-50 border-gray-200",
+            "category": "career",
+            "chapterIds": [
+                "fp-04"
+            ],
+            "tags": {
+                "level": "intro",
+                "category": "git"
+            }
+        },
+        {
+            "id": "free-data-libs",
+            "name": "Data Libraries & SQL",
+            "displayName": "Week 5: Numpy, Pandas, SQL",
+            "color": "bg-cyan-50 border-cyan-200",
+            "category": "foundation",
+            "chapterIds": [
+                "fp-05"
+            ]
+        },
+        {
+            "id": "free-math",
+            "name": "Math & Statistics",
+            "displayName": "Week 6-8: Math & Stats for AI",
+            "color": "bg-emerald-50 border-emerald-200",
+            "category": "foundation",
+            "chapterIds": [
+                "fp-06"
+            ]
+        },
+        {
+            "id": "free-ml",
+            "name": "Machine Learning",
+            "displayName": "Week 9-11: Machine Learning",
+            "color": "bg-yellow-50 border-yellow-200",
+            "category": "core-ai",
+            "chapterIds": [
+                "fp-07",
+                "fp-08"
+            ]
+        },
+        {
+            "id": "free-devops",
+            "name": "MLOps & DevOps",
+            "displayName": "Week 12-13: DevOps & MLOps",
+            "color": "bg-orange-50 border-orange-200",
+            "category": "specialization",
+            "chapterIds": [
+                "fp-09"
+            ]
+        },
+        {
+            "id": "free-ml-projects",
+            "name": "ML Projects",
+            "displayName": "Week 14: ML Projects",
+            "color": "bg-red-50 border-red-200",
+            "category": "core-ai",
+            "chapterIds": [
+                "fp-10"
+            ]
+        },
+        {
+            "id": "free-dl",
+            "name": "Deep Learning",
+            "displayName": "Week 15-18: Deep Learning",
+            "color": "bg-violet-50 border-violet-200",
+            "category": "core-ai",
+            "chapterIds": [
+                "fp-11",
+                "fp-12"
+            ]
+        },
+        {
+            "id": "free-nlp",
+            "name": "NLP Track",
+            "displayName": "Week 19-21: NLP Specialization",
+            "color": "bg-pink-50 border-pink-200",
+            "category": "specialization",
+            "chapterIds": [
+                "fp-13"
+            ]
+        },
+        {
+            "id": "free-cv",
+            "name": "CV Track",
+            "displayName": "Week 19-21: Computer Vision Specialization",
+            "color": "bg-fuchsia-50 border-fuchsia-200",
+            "category": "specialization",
+            "chapterIds": [
+                "fp-14"
+            ]
+        },
+        {
+            "id": "free-genai",
+            "name": "GenAI & Agents",
+            "displayName": "Week 22-24: GenAI & Agentic AI",
+            "color": "bg-rose-50 border-rose-200",
+            "category": "specialization",
+            "chapterIds": [
+                "fp-15"
+            ]
+        },
+        {
+            "id": "free-genai-projects",
+            "name": "GenAI Projects",
+            "displayName": "Week 25-27: GenAI Projects",
+            "color": "bg-teal-50 border-teal-200",
+            "category": "specialization",
+            "chapterIds": [
+                "fp-16"
+            ]
+        },
+        {
+            "id": "free-unguided",
+            "name": "Unguided Projects",
+            "displayName": "Week 28-29: Unguided Projects",
+            "color": "bg-slate-50 border-slate-200",
+            "category": "career",
+            "chapterIds": [
+                "fp-17"
+            ]
+        },
+        {
+            "id": "free-cloud",
+            "name": "Cloud (AWS/Azure)",
+            "displayName": "Week 30-32: Cloud Skills",
+            "color": "bg-sky-50 border-sky-200",
+            "category": "specialization",
+            "chapterIds": [
+                "fp-18"
+            ]
+        },
+        {
+            "id": "free-career",
+            "name": "Career & Branding",
+            "displayName": "Week 33+: Career & Branding",
+            "color": "bg-lime-50 border-lime-200",
+            "category": "career",
+            "chapterIds": [
+                "fp-19"
+            ]
+        }
+    ],
+    "chapters": [
+        {
+            "id": "fp-01",
+            "title": "AI Basics & Python Fundamentals",
+            "durationWeeks": 1,
+            "subjectId": "free-python",
+            "topics": [
+                "AI Landscape (ML, DL, GenAI)",
+                "Variables, Lists, Loops",
+                "Functions & Modules",
+                "File Handling & OOP"
+            ],
+            "resources": [
+                {
+                    "label": "AI Basics Video",
+                    "url": "https://www.youtube.com/watch?v=VGFpV3Qj4as"
+                },
+                {
+                    "label": "Codebasics Python Playlist (First 16)",
+                    "url": "https://bit.ly/3X6CCC7"
+                }
+            ]
+        },
+        {
+            "id": "fp-02",
+            "title": "Data Structures & Algorithms",
+            "durationWeeks": 1,
+            "subjectId": "free-dsa",
+            "topics": [
+                "Big O Notation",
+                "Arrays, Hash Tables",
+                "Binary Search, Recursion",
+                "Trees & Graphs"
+            ],
+            "resources": [
+                {
+                    "label": "DSA Playlist",
+                    "url": "https://bit.ly/3uiW2Lf"
+                }
+            ]
+        },
+        {
+            "id": "fp-03",
+            "title": "Advanced Python",
+            "durationWeeks": 1,
+            "subjectId": "free-adv-python",
+            "topics": [
+                "Generators & Iterators",
+                "Decorators",
+                "Multithreading/Processing"
+            ],
+            "resources": [
+                {
+                    "label": "Advanced Python (Videos 17-27)",
+                    "url": "https://bit.ly/3X6CCC7"
+                }
+            ]
+        },
+        {
+            "id": "fp-04",
+            "title": "Git & GitHub",
+            "durationWeeks": 1,
+            "subjectId": "free-git",
+            "topics": [
+                "Version Control Systems",
+                "Commit, Push, Pull",
+                "Branching & Merging",
+                "Pull Requests"
+            ],
+            "resources": [
+                {
+                    "label": "Git Playlist",
+                    "url": "https://bit.ly/3SECQQ7"
+                }
+            ]
+        },
+        {
+            "id": "fp-05",
+            "title": "Numpy, Pandas & SQL",
+            "durationWeeks": 1,
+            "subjectId": "free-data-libs",
+            "topics": [
+                "Numpy Matrix Ops",
+                "Pandas Dataframes",
+                "Matplotlib/Seaborn basics",
+                "SQL Basics (Joins, Group By)"
+            ],
+            "resources": [
+                {
+                    "label": "Math & Stats Course (Ch 4-5 Free)",
+                    "url": "https://codebasics.io/courses/math-and-statistics-for-data-science"
+                },
+                {
+                    "label": "SQL Tutorial",
+                    "url": "https://www.youtube.com/watch?v=Rm0xH2Vpfi0"
+                }
+            ]
+        },
+        {
+            "id": "fp-06",
+            "title": "Math & Stats for AI",
+            "durationWeeks": 3,
+            "subjectId": "free-math",
+            "topics": [
+                "Descriptive & Inferential Stats",
+                "Linear Algebra (Vectors/Matrices)",
+                "Calculus (Derivatives)",
+                "Probability & Distributions",
+                "Hypothesis Testing"
+            ],
+            "resources": [
+                {
+                    "label": "Khan Academy Stats",
+                    "url": "https://www.khanacademy.org/math/statistics-probability"
+                },
+                {
+                    "label": "StatQuest Channel",
+                    "url": "https://www.youtube.com/@statquest"
+                },
+                {
+                    "label": "3Blue1Brown",
+                    "url": "https://www.youtube.com/@3blue1brown"
+                }
+            ]
+        },
+        {
+            "id": "fp-07",
+            "title": "ML: Preprocessing & Algorithms",
+            "durationWeeks": 2,
+            "subjectId": "free-ml",
+            "topics": [
+                "Data Cleaning & Preprocessing",
+                "Linear/Logistic Regression",
+                "Decision Trees & Random Forest",
+                "XGBoost",
+                "Model Evaluation"
+            ],
+            "resources": [
+                {
+                    "label": "ML Playlist (Codebasics)",
+                    "url": "https://bit.ly/3io5qqX"
+                }
+            ]
+        },
+        {
+            "id": "fp-08",
+            "title": "ML: Unsupervised & Feature Eng",
+            "durationWeeks": 1,
+            "subjectId": "free-ml",
+            "topics": [
+                "K-Means Clustering",
+                "PCA",
+                "Feature Engineering",
+                "Hyperparameter Tuning"
+            ],
+            "resources": [
+                {
+                    "label": "Feature Engineering Playlist",
+                    "url": "https://bit.ly/3IFa3Yf"
+                }
+            ]
+        },
+        {
+            "id": "fp-09",
+            "title": "DevOps, MLOps & FastAPI",
+            "durationWeeks": 2,
+            "subjectId": "free-devops",
+            "topics": [
+                "FastAPI Development",
+                "MLFlow Experiment Tracking",
+                "Docker Containers",
+                "CI/CD Basics"
+            ],
+            "resources": [
+                {
+                    "label": "FastAPI Tutorial",
+                    "url": "https://bit.ly/497p6Ex"
+                },
+                {
+                    "label": "MLOps Overview",
+                    "url": "https://bit.ly/3R4uGA0"
+                },
+                {
+                    "label": "Docker Tutorial",
+                    "url": "https://bit.ly/3uCNpeE"
+                }
+            ]
+        },
+        {
+            "id": "fp-10",
+            "title": "End-to-End ML Projects",
+            "durationWeeks": 1,
+            "isProject": true,
+            "subjectId": "free-ml-projects",
+            "topics": [
+                "Bangalore House Price Prediction",
+                "End-to-end Pipeline",
+                "Deployment to AWS"
+            ],
+            "resources": [
+                {
+                    "label": "Project Playlist",
+                    "url": "https://bit.ly/3ivycWr"
+                }
+            ]
+        },
+        {
+            "id": "fp-11",
+            "title": "Neural Networks & PyTorch",
+            "durationWeeks": 2,
+            "subjectId": "free-dl",
+            "topics": [
+                "Forward/Back Propagation",
+                "MLP",
+                "Activation Functions",
+                "PyTorch Basics"
+            ],
+            "resources": [
+                {
+                    "label": "Deep Learning Playlist",
+                    "url": "https://bit.ly/3vOZ3zV"
+                },
+                {
+                    "label": "CampusX PyTorch",
+                    "url": "https://bit.ly/3K353Qg"
+                }
+            ]
+        },
+        {
+            "id": "fp-12",
+            "title": "CNNs & Transformers",
+            "durationWeeks": 2,
+            "subjectId": "free-dl",
+            "topics": [
+                "Convolutional Neural Networks",
+                "RNN & LSTM",
+                "Transformers Architecture",
+                "Potato Disease Classification Project"
+            ],
+            "resources": [
+                {
+                    "label": "Potato Disease Project",
+                    "url": "https://bit.ly/3QzkVJi"
+                }
+            ]
+        },
+        {
+            "id": "fp-13",
+            "title": "NLP Specialization",
+            "durationWeeks": 3,
+            "subjectId": "free-nlp",
+            "topics": [
+                "Regex & Text Preprocessing",
+                "TF-IDF, Word2Vec, Embeddings",
+                "Spacy & NLTK",
+                "Log Classification Project"
+            ],
+            "resources": [
+                {
+                    "label": "NLP Playlist",
+                    "url": "https://bit.ly/3XnjfEZ"
+                },
+                {
+                    "label": "Log Classification Project",
+                    "url": "https://bit.ly/4hu5EoL"
+                }
+            ]
+        },
+        {
+            "id": "fp-14",
+            "title": "Computer Vision Specialization",
+            "durationWeeks": 3,
+            "subjectId": "free-cv",
+            "topics": [
+                "Image Processing (OpenCV)",
+                "YOLO Object Detection",
+                "Data Augmentation",
+                "Advanced CNN Architectures"
+            ],
+            "resources": [
+                {
+                    "label": "Computer Vision Resources",
+                    "url": "https://bit.ly/3vOZ3zV"
+                }
+            ]
+        },
+        {
+            "id": "fp-15",
+            "title": "GenAI & Agentic AI",
+            "durationWeeks": 3,
+            "subjectId": "free-genai",
+            "topics": [
+                "LLMs & Vector DBs",
+                "RAG Pipeline",
+                "LangChain & LangGraph",
+                "CrewAI Multi-Agent Systems"
+            ],
+            "resources": [
+                {
+                    "label": "GenAI Crash Course",
+                    "url": "https://bit.ly/3Fn7Zoh"
+                },
+                {
+                    "label": "LangGraph Tutorial",
+                    "url": "https://www.youtube.com/watch?v=CnXdddeZ4tQ"
+                },
+                {
+                    "label": "CrewAI Video",
+                    "url": "https://www.youtube.com/watch?v=G42J2MSKyc8"
+                }
+            ]
+        },
+        {
+            "id": "fp-16",
+            "title": "GenAI Capstone Projects",
+            "durationWeeks": 3,
+            "isProject": true,
+            "subjectId": "free-genai-projects",
+            "topics": [
+                "RAG Chatbot with RBAC",
+                "Adverse Drug Event Detection",
+                "Real-world Problem Solving"
+            ],
+            "resources": [
+                {
+                    "label": "GenAI Project Playlist",
+                    "url": "https://bit.ly/4ilzEnX"
+                }
+            ]
+        },
+        {
+            "id": "fp-17",
+            "title": "Unguided Portfolio Projects",
+            "durationWeeks": 2,
+            "isProject": true,
+            "subjectId": "free-unguided",
+            "topics": [
+                "Independent Research",
+                "Full-stack AI Implementation",
+                "Documentation & Portfolio Building"
+            ],
+            "resources": [
+                {
+                    "label": "RAG Chatbot (RBAC)",
+                    "url": "https://bit.ly/47SttUq"
+                },
+                {
+                    "label": "Drug Event Detection (NLP)",
+                    "url": "https://bit.ly/43oup1y"
+                }
+            ]
+        },
+        {
+            "id": "fp-18",
+            "title": "Cloud Skills (AWS/Azure)",
+            "durationWeeks": 3,
+            "subjectId": "free-cloud",
+            "topics": [
+                "Cloud Fundamentals (IAM, Storage)",
+                "Serverless (Lambda/Functions)",
+                "Sagemaker/Azure ML",
+                "Model Deployment"
+            ],
+            "resources": []
+        },
+        {
+            "id": "fp-19",
+            "title": "Career & Personal Branding",
+            "durationWeeks": 1,
+            "subjectId": "free-career",
+            "topics": [
+                "LinkedIn Optimization",
+                "Resume Building (ATS)",
+                "Kaggle & Open Source",
+                "Job Application Strategy"
+            ],
+            "resources": [
+                {
+                    "label": "Resume Tips",
+                    "url": "https://www.youtube.com/watch?v=buQSI8NLOMw"
+                },
+                {
+                    "label": "LinkedIn Checklist",
+                    "url": "https://codebasics.io/"
+                }
+            ]
+        }
+    ]
+}

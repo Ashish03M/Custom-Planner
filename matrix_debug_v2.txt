@@ -1,0 +1,118 @@
+Learner | Background | Avail | Label | Est. Months | Mismatch?
+----------------------------------------------------------------
+free     | beginner     | 3-5   | 12+ months   | 24 | 
+free     | beginner     | 5-10  | 8-12 months  | 11 | 
+free     | beginner     | 10-20 | 6-8 months   | 7 | 
+free     | beginner     | 20-30 | 4-6 months   | 5 | 
+free     | beginner     | 30-40 | 3-5 months   | 4 | 
+free     | beginner     | full-time | 3-4 months   | 3 | 
+free     | student      | 3-5   | 12+ months   | 24 | 
+free     | student      | 5-10  | 8-12 months  | 11 | 
+free     | student      | 10-20 | 6-8 months   | 7 | 
+free     | student      | 20-30 | 4-6 months   | 5 | 
+free     | student      | 30-40 | 3-5 months   | 4 | 
+free     | student      | full-time | 3-4 months   | 3 | 
+free     | software-dev | 3-5   | 12+ months   | 24 | 
+free     | software-dev | 5-10  | 8-12 months  | 11 | 
+free     | software-dev | 10-20 | 6-8 months   | 7 | 
+free     | software-dev | 20-30 | 4-6 months   | 5 | 
+free     | software-dev | 30-40 | 3-5 months   | 4 | 
+free     | software-dev | full-time | 3-4 months   | 3 | 
+free     | data-analyst | 3-5   | 12+ months   | 24 | 
+free     | data-analyst | 5-10  | 8-12 months  | 11 | 
+free     | data-analyst | 10-20 | 6-8 months   | 7 | 
+free     | data-analyst | 20-30 | 4-6 months   | 5 | 
+free     | data-analyst | 30-40 | 3-5 months   | 4 | 
+free     | data-analyst | full-time | 3-4 months   | 3 | 
+free     | tech-pro     | 3-5   | 12+ months   | 24 | 
+free     | tech-pro     | 5-10  | 8-12 months  | 11 | 
+free     | tech-pro     | 10-20 | 6-8 months   | 7 | 
+free     | tech-pro     | 20-30 | 4-6 months   | 5 | 
+free     | tech-pro     | 30-40 | 3-5 months   | 4 | 
+free     | tech-pro     | full-time | 3-4 months   | 3 | 
+free     | non-tech     | 3-5   | 12+ months   | 24 | 
+free     | non-tech     | 5-10  | 8-12 months  | 11 | 
+free     | non-tech     | 10-20 | 6-8 months   | 7 | 
+free     | non-tech     | 20-30 | 4-6 months   | 5 | 
+free     | non-tech     | 30-40 | 3-5 months   | 4 | 
+free     | non-tech     | full-time | 3-4 months   | 3 | 
+free     | career-gap   | 3-5   | 12+ months   | 24 | 
+free     | career-gap   | 5-10  | 8-12 months  | 11 | 
+free     | career-gap   | 10-20 | 6-8 months   | 7 | 
+free     | career-gap   | 20-30 | 4-6 months   | 5 | 
+free     | career-gap   | 30-40 | 3-5 months   | 4 | 
+free     | career-gap   | full-time | 3-4 months   | 3 | 
+free     | manager      | 3-5   | 12+ months   | 24 | 
+free     | manager      | 5-10  | 8-12 months  | 11 | 
+free     | manager      | 10-20 | 6-8 months   | 7 | 
+free     | manager      | 20-30 | 4-6 months   | 5 | 
+free     | manager      | 30-40 | 3-5 months   | 4 | 
+free     | manager      | full-time | 3-4 months   | 3 | 
+free     | academic     | 3-5   | 12+ months   | 24 | 
+free     | academic     | 5-10  | 8-12 months  | 11 | 
+free     | academic     | 10-20 | 6-8 months   | 7 | 
+free     | academic     | 20-30 | 4-6 months   | 5 | 
+free     | academic     | 30-40 | 3-5 months   | 4 | 
+free     | academic     | full-time | 3-4 months   | 3 | 
+bootcamp | beginner     | 3-5   | 12+ months   | 48 | 
+Initial Syllabus Sum: 72.60000000000002
+--- DEBUG ---
+Learner: bootcamp
+Background: beginner
+Profile Multiplier: 0.66
+Availability Factor: 1.2
+Total Weeks: 87.50000000000001
+Est Months: 21
+bootcamp | beginner     | 5-10  | 8-12 months  | 21 | HIGH
+bootcamp | beginner     | 10-20 | 6-8 months   | 13 | HIGH
+bootcamp | beginner     | 20-30 | 4-6 months   | 9 | 
+bootcamp | beginner     | 30-40 | 3-5 months   | 7 | 
+bootcamp | beginner     | full-time | 3-4 months   | 6 | 
+bootcamp | student      | 3-5   | 12+ months   | 48 | 
+bootcamp | student      | 5-10  | 8-12 months  | 21 | HIGH
+bootcamp | student      | 10-20 | 6-8 months   | 13 | HIGH
+bootcamp | student      | 20-30 | 4-6 months   | 9 | 
+bootcamp | student      | 30-40 | 3-5 months   | 7 | 
+bootcamp | student      | full-time | 3-4 months   | 6 | 
+bootcamp | software-dev | 3-5   | 12+ months   | 48 | 
+bootcamp | software-dev | 5-10  | 8-12 months  | 21 | HIGH
+bootcamp | software-dev | 10-20 | 6-8 months   | 13 | HIGH
+bootcamp | software-dev | 20-30 | 4-6 months   | 9 | 
+bootcamp | software-dev | 30-40 | 3-5 months   | 7 | 
+bootcamp | software-dev | full-time | 3-4 months   | 6 | 
+bootcamp | data-analyst | 3-5   | 12+ months   | 48 | 
+bootcamp | data-analyst | 5-10  | 8-12 months  | 21 | HIGH
+bootcamp | data-analyst | 10-20 | 6-8 months   | 13 | HIGH
+bootcamp | data-analyst | 20-30 | 4-6 months   | 9 | 
+bootcamp | data-analyst | 30-40 | 3-5 months   | 7 | 
+bootcamp | data-analyst | full-time | 3-4 months   | 6 | 
+bootcamp | tech-pro     | 3-5   | 12+ months   | 48 | 
+bootcamp | tech-pro     | 5-10  | 8-12 months  | 21 | HIGH
+bootcamp | tech-pro     | 10-20 | 6-8 months   | 13 | HIGH
+bootcamp | tech-pro     | 20-30 | 4-6 months   | 9 | 
+bootcamp | tech-pro     | 30-40 | 3-5 months   | 7 | 
+bootcamp | tech-pro     | full-time | 3-4 months   | 6 | 
+bootcamp | non-tech     | 3-5   | 12+ months   | 48 | 
+bootcamp | non-tech     | 5-10  | 8-12 months  | 21 | HIGH
+bootcamp | non-tech     | 10-20 | 6-8 months   | 13 | HIGH
+bootcamp | non-tech     | 20-30 | 4-6 months   | 9 | 
+bootcamp | non-tech     | 30-40 | 3-5 months   | 7 | 
+bootcamp | non-tech     | full-time | 3-4 months   | 6 | 
+bootcamp | career-gap   | 3-5   | 12+ months   | 48 | 
+bootcamp | career-gap   | 5-10  | 8-12 months  | 21 | HIGH
+bootcamp | career-gap   | 10-20 | 6-8 months   | 13 | HIGH
+bootcamp | career-gap   | 20-30 | 4-6 months   | 9 | 
+bootcamp | career-gap   | 30-40 | 3-5 months   | 7 | 
+bootcamp | career-gap   | full-time | 3-4 months   | 6 | 
+bootcamp | manager      | 3-5   | 12+ months   | 48 | 
+bootcamp | manager      | 5-10  | 8-12 months  | 21 | HIGH
+bootcamp | manager      | 10-20 | 6-8 months   | 13 | HIGH
+bootcamp | manager      | 20-30 | 4-6 months   | 9 | 
+bootcamp | manager      | 30-40 | 3-5 months   | 7 | 
+bootcamp | manager      | full-time | 3-4 months   | 6 | 
+bootcamp | academic     | 3-5   | 12+ months   | 48 | 
+bootcamp | academic     | 5-10  | 8-12 months  | 21 | HIGH
+bootcamp | academic     | 10-20 | 6-8 months   | 13 | HIGH
+bootcamp | academic     | 20-30 | 4-6 months   | 9 | 
+bootcamp | academic     | 30-40 | 3-5 months   | 7 | 
+bootcamp | academic     | full-time | 3-4 months   | 6 | 

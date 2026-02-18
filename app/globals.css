@@ -88,7 +88,7 @@
 
 @media print {
   @page {
-    margin: 1cm;
+    margin: 15mm;
     size: auto;
   }
 
@@ -96,7 +96,16 @@
     print-color-adjust: exact;
     -webkit-print-color-adjust: exact;
     background-color: white !important;
-    overflow: visible !important;
+    color: black !important;
+  }
+
+  /* Ensure the roadmap container is visible and flows naturally */
+  .print\:p-8 {
+    padding: 2rem !important;
+  }
+
+  .print\:bg-white {
+    background-color: white !important;
   }
 
   /* Hide scrollbars during print */

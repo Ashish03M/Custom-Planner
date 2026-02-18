@@ -22,9 +22,10 @@ type ExperienceStepProps = {
     onGenerate: () => void;
     goal: string;
     profile: string;
+    nextLabel?: string;
 };
 
-export default function ExperienceStep({ experience, onChange, onBack, onGenerate, goal, profile }: ExperienceStepProps) {
+export default function ExperienceStep({ experience, onChange, onBack, onGenerate, goal, profile, nextLabel }: ExperienceStepProps) {
     const toggle = (key: string) => {
         onChange({ ...experience, [key]: !experience[key as keyof ExperienceState] });
     };
@@ -123,7 +124,7 @@ export default function ExperienceStep({ experience, onChange, onBack, onGenerat
                     onClick={onGenerate}
                     className="flex-1 rounded-xl py-4 h-auto text-lg font-bold"
                 >
-                    <Rocket className="w-5 h-5 mr-2" /> Build My Custom Roadmap
+                    <Rocket className="w-5 h-5 mr-2" /> {nextLabel || "Build My Custom Roadmap"}
                 </Button>
             </div>
         </motion.div>

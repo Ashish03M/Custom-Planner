@@ -1,9 +1,21 @@
 import { NextRequest, NextResponse } from "next/server";
 import { readSyllabus, writeSyllabus } from "@/lib/syllabusStore";
 import { isAuthenticatedFromRequest } from "@/lib/auth";
+import fs from "fs/promises";
+import path from "path";
 
-export async function GET() {
+export async function GET(req: NextRequest) {
     try {
+        const { searchParams } = new URL(req.url);
+        const type = searchParams.get("type");
+
+        if (type === "free") {
+            const filePath = path.join(process.cwd(), "data", "free_syllabus.json");
+            const fileContent = await fs.readFile(filePath, "utf-8");
+            const data = JSON.parse(fileContent);
+            return NextResponse.json(data);
+        }
+
         const data = await readSyllabus();
         return NextResponse.json(data);
     } catch {

@@ -12,6 +12,7 @@ export type Subject = {
     color: string;
     category: SubjectCategory;
     chapterIds: string[];
+    tags?: { category: string; level: string };
 };
 
 export type SyllabusData = {
